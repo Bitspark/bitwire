@@ -173,8 +173,8 @@ importers:
         specifier: 0.16.0
         version: 0.16.0
       '@bitspark/ontos-data':
-        specifier: 0.16.0
-        version: 0.16.0
+        specifier: 0.18.0
+        version: 0.18.0
       '@bitspark/ontos-wire':
         specifier: 0.16.0
         version: 0.16.0
@@ -205,11 +205,20 @@ packages:
   '@bitspark/ontos-codec@0.16.0':
     resolution: {integrity: sha512-IwKFL4nrBRFfdlzCxu2i7nPHO+3+HHoqcgU6yyt5gYnq2BoPjr9vo8j4cuElJtfotGCAfh3L2xR8VMjDEdKXyg==}
 
+  '@bitspark/ontos-codec@0.18.0':
+    resolution: {integrity: sha512-0GOvsqlP2yuEvVZSywxEQkv33btaTe2kBSWyRWMXemuAnp8jBl38YxrytLmA4YiGlr9bW1gjPnq/6zjtCLlrJg==}
+    engines: {node: '>=18.3.0'}
+
   '@bitspark/ontos-core@0.16.0':
     resolution: {integrity: sha512-23AlUWmQMwZrKNaneMKnepzLViRM+PiSbgkY4ycjqELvj2ibO7HQLNIwKS7xpRmTbjoU2UCuOiGa/MLwRSIEog==}
 
-  '@bitspark/ontos-data@0.16.0':
-    resolution: {integrity: sha512-2QfmGMzYtuV35f03l291Z2ssTX6UqQvcoavl22iSQuFv8O9g6RqAbeNFFZPBRiHOWNGbI6NVcRLGIXaROj1LBg==}
+  '@bitspark/ontos-core@0.18.0':
+    resolution: {integrity: sha512-GVydEa6wo3upaTmxtl72AyM39TSJggdelndIphhw0jrtr/FL8K5HMJbpqimspWA8mJnWGHsnsmKr5Fhd+hubBA==}
+    engines: {node: '>=18.3.0'}
+
+  '@bitspark/ontos-data@0.18.0':
+    resolution: {integrity: sha512-10B2UvFN6RwuC+hWT29dPXzd9K2ONWC92k+ZMLtBQWYWiyG9/D5ksFVqSo1G/kHOlxmCO5qhltL42CCQ4xlSPA==}
+    engines: {node: '>=18.3.0'}
 
   '@bitspark/ontos-wire@0.16.0':
     resolution: {integrity: sha512-0mbjbl1Lw5gdxw8iFxebRzrcAQde/vZZ0XWIjhgFi+zNHfXdaCQmIES1DUk83+nK3McwH+n4cfQv3PduoRncKA==}
@@ -349,12 +358,18 @@ snapshots:
     dependencies:
       '@bitspark/ontos-core': 0.16.0
 
+  '@bitspark/ontos-codec@0.18.0':
+    dependencies:
+      '@bitspark/ontos-core': 0.18.0
+
   '@bitspark/ontos-core@0.16.0': {}
 
-  '@bitspark/ontos-data@0.16.0':
+  '@bitspark/ontos-core@0.18.0': {}
+
+  '@bitspark/ontos-data@0.18.0':
     dependencies:
-      '@bitspark/ontos-codec': 0.16.0
-      '@bitspark/ontos-core': 0.16.0
+      '@bitspark/ontos-codec': 0.18.0
+      '@bitspark/ontos-core': 0.18.0
 
   '@bitspark/ontos-wire@0.16.0':
     dependencies:
