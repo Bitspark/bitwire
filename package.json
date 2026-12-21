@@ -16,7 +16,7 @@
     "smoke:packed": "node scripts/smoke-packed.mjs"
   },
   "devDependencies": {
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "@bitspark/ontos-core": "0.16.0",
     "@bitspark/ontos-codec": "0.16.0",
     "@bitspark/ontos-data": "0.16.0",
